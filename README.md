@@ -56,8 +56,7 @@ sfml-system.lib
 После этого нажать:
 Применить - ОК.
 
-Открыть папку:
-C:\SFML\SFML-2.6.2\bin.
+Открыть папку: C:\SFML\SFML-2.6.2\bin.
 Скопировать файлы:
 sfml-graphics-2.dll  
 sfml-window-2.dll  
